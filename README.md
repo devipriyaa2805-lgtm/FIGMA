@@ -35,9 +35,9 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 
-1. index.html
+## HTML Code (`index.html`)
 
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -53,7 +53,6 @@ Select the specific frame while generating code using Anima plugin.
 
     <header class="navbar">
         <div class="logo">Eventify</div>
-
         <nav>
             <a class="active" href="#home">Home</a>
             <a href="#events">Events</a>
@@ -65,22 +64,16 @@ Select the specific frame while generating code using Anima plugin.
     <section class="hero" id="home">
         <div class="hero-content">
             <h1>Discover Amazing Events</h1>
-
             <p>
                 Explore exciting events, connect with people,
                 and create unforgettable memories.
                 Find your next experience with Eventify.
             </p>
-
-            <a href="#events" class="register-btn">
-                Register Now
-            </a>
+            <a href="#events" class="register-btn">Register Now</a>
         </div>
 
         <div class="hero-image">
-            <img
-                src="https://c.animaapp.com/OHSXI6Gn/img/premium-vector-1683141019260-d3dc2bf5217b-1.png"
-                alt="Event illustration">
+            <img src="https://c.animaapp.com/OHSXI6Gn/img/premium-vector-1683141019260-d3dc2bf5217b-1.png" alt="Event illustration">
         </div>
     </section>
 
@@ -88,35 +81,19 @@ Select the specific frame while generating code using Anima plugin.
         <h2>Events</h2>
 
         <div class="event-container">
-
             <div class="event-card">
-                <img
-                    src="https://c.animaapp.com/OHSXI6Gn/img/image-2@2x.png"
-                    alt="Creative Design Fest">
-
+                <img src="https://c.animaapp.com/OHSXI6Gn/img/image-2@2x.png" alt="Creative Design Fest">
                 <h3>Creative Design Fest</h3>
-
                 <p>20 January 2027 · Chennai</p>
-
-                <a href="#contact" class="details-btn">
-                    View Details
-                </a>
+                <a href="#contact" class="details-btn">View Details</a>
             </div>
 
             <div class="event-card">
-                <img
-                    src="https://c.animaapp.com/OHSXI6Gn/img/image-3@2x.png"
-                    alt="AI Future Conference">
-
+                <img src="https://c.animaapp.com/OHSXI6Gn/img/image-3@2x.png" alt="AI Future Conference">
                 <h3>AI &amp; Future Conference</h3>
-
                 <p>25 January 2027 · Chennai</p>
-
-                <a href="#contact" class="details-btn">
-                    View Details
-                </a>
+                <a href="#contact" class="details-btn">View Details</a>
             </div>
-
         </div>
     </section>
 
@@ -130,10 +107,11 @@ Select the specific frame while generating code using Anima plugin.
 
 </body>
 </html>
+```
 
-2. style.css
+## CSS Code (`style.css`)
 
-
+```css
 * {
     margin: 0;
     padding: 0;
@@ -150,8 +128,6 @@ body {
     width: 100%;
     min-height: 100vh;
 }
-
-/* Navigation */
 
 .navbar {
     height: 85px;
@@ -183,8 +159,6 @@ nav a.active,
 nav a:hover {
     color: #7047eb;
 }
-
-/* Hero Section */
 
 .hero {
     min-height: 570px;
@@ -229,8 +203,6 @@ nav a:hover {
     width: 100%;
     height: auto;
 }
-
-/* Events */
 
 .events {
     padding: 45px 90px 70px;
@@ -283,8 +255,6 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* Footer */
-
 footer {
     background: #25213a;
     color: white;
@@ -296,8 +266,6 @@ footer {
 footer h3 {
     color: #b8a1ff;
 }
-
-/* Responsive */
 
 @media (max-width: 768px) {
     .navbar {
@@ -339,10 +307,11 @@ footer h3 {
         width: 100%;
     }
 }
+```
 
-3. globals.css
+## Global CSS Code (`globals.css`)
 
-
+```css
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 * {
@@ -362,7 +331,7 @@ body {
 a {
     text-decoration: none;
 }
-
+```
 ## OUTPUT:
 
 <img width="1848" height="876" alt="Screenshot (281)" src="https://github.com/user-attachments/assets/09f8add8-375e-4ebc-9070-2d5c9fa4a0a7" />
