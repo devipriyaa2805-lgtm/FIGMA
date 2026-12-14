@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins, Arial, sans-serif;
+    background: #f8f5ff;
+    color: #25213a;
+}
+
+.home-page {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.navbar {
+    height: 85px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 90px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #7047eb;
+}
+
+nav {
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+nav a.active,
+nav a:hover {
+    color: #7047eb;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 90px;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #6b6678;
+    margin-bottom: 35px;
+}
+
+.register-btn {
+    display: inline-block;
+    background: #7047eb;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+}
+
+.events {
+    padding: 45px 90px 70px;
+}
+
+.events h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.event-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.event-card {
+    background: white;
+    width: 50%;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.event-card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.event-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.details-btn {
+    display: inline-block;
+    background: #7047eb;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer {
+    background: #25213a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #b8a1ff;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .events {
+        padding: 35px 25px;
+    }
+
+    .event-container {
+        flex-direction: column;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+}
