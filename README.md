@@ -1,4 +1,4 @@
-# EX.NO: 08 Event Registration Web Application
+# EX.NO: 09 Event Registration Web Application
 ## Date: 10-12-2026
 
 ## AIM:
